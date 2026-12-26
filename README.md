@@ -24,6 +24,12 @@ A skill for Claude. It works with pasted or exported text, so no bot is required
 
 Unzip `discord-conflict-mediator.zip` into `~/.claude/skills/`.
 
+## What's new in 1.1.0
+
+- Reads text copied from Discord correctly, including grouped messages, server tags and edits
+- Treats threats to share private messages as a safety issue and suggests a check-in with members who may leave
+- Output fits Discord: no tables, and long text is split at the 2,000-character limit
+
 ## Try it
 
 > What actually happened in this argument, and how should I reply?

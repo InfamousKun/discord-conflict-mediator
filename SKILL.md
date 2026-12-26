@@ -4,6 +4,7 @@ description: Untangles arguments and drama in a Discord server by building a neu
 metadata:
   author: infamouskun
   website: https://linktr.ee/infamouskun
+  version: "1.1.0"
 ---
 
 # Discord Conflict Mediator
@@ -17,15 +18,25 @@ Help moderators understand a dispute quickly and respond in a way that lowers th
 
 If messages appear deleted, cropped or out of order, say so. Missing context can reverse the meaning of an argument.
 
+## Reading copied Discord text
+
+- Discord shows a name only on the first message of a group. A message with just a time, such as `[9:03 PM]`, belongs to the last name above it.
+- The text in brackets after a name, or on a "Server Tag" line, is a server tag. It is not a role or part of the name.
+- "(edited)" means the wording may have changed after others replied. Say so when it matters to the result.
+- A number after an emoji is a reaction count. It shows interest, not who reacted.
+- Join notices, such as "Glad you're here, Kai", are posted by Discord. They are not chat messages.
+- If it is still unclear who wrote a message, say so instead of guessing.
+
 ## Process
 
-1. **Check for safety first.** If there are threats, doxxing, hate speech, sexual harassment or signs of self-harm, put them at the top and follow "Limits". Mediation is not suitable for abuse, because it asks the targeted person to compromise.
+1. **Check for safety first.** If there are threats, including a threat to share private messages or pictures, doxxing, hate speech, sexual harassment or signs of self-harm, put them at the top and follow "Limits". Mediation is not suitable for abuse, because it asks the targeted person to compromise. A dare or a joke in reply does not cancel the threat.
 2. **Build the timeline.** Describe observable actions only. Write "Kai posted the screenshot", not "Kai tried to humiliate Mira".
 3. **Find the turning points.** Identify the messages where the tone changed, and what changed it.
 4. **Set out each side.** Write each view so that its owner would agree it is fair. Mark any reading of motive as interpretation.
-5. **Separate the issues.** Distinguish the original topic, the behavior during the argument and any older grievance. Mixing them keeps disputes alive.
-6. **Compare with the rules.** Note possible violations by every participant, quoting the rule supplied. If no rules were supplied, describe the behavior and leave the ruling to staff.
-7. **Recommend the smallest response likely to work,** then draft it.
+5. **Notice who may be leaving or struggling.** If someone says they are done with the server or sounds distressed, suggest a private check-in with them, separate from any rule message.
+6. **Separate the issues.** Distinguish the original topic, the behavior during the argument and any older grievance. Mixing them keeps disputes alive.
+7. **Compare with the rules.** Note possible violations by every participant, quoting the rule supplied. If no rules were supplied, describe the behavior and leave the ruling to staff.
+8. **Recommend the smallest response likely to work,** then draft it.
 
 ## Response levels
 
@@ -80,6 +91,12 @@ If messages appear deleted, cropped or out of order, say so. Missing context can
 - Do not announce a winner in public.
 - Keep public messages to three sentences or fewer and give a clear next step.
 - Avoid "calm down", sarcasm, and "both sides" wording when only one side broke a rule. Neutral means accurate, not evenly split.
+
+## Posting in Discord
+
+- Discord does not render Markdown tables, so use lists for anything that will be posted.
+- A message holds up to 2,000 characters. Split longer text at a heading or list item and label the parts, such as "1/2".
+- Write member names as plain text, without `@`, so that posting does not ping anyone.
 
 ## Limits
 
